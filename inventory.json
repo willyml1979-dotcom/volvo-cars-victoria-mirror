@@ -1,52 +1,72 @@
 {
   "dealership": "Volvo Cars Victoria",
-  "generated_at": "2026-11-18T21:11:28",
-  "vehicle_count": 73,
+  "generated_at": "2026-12-10T16:13:36",
+  "vehicle_count": 75,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2011 Nissan Pathfinder S AWD at",
-      "vin": "5N1AR1NB2BC605743",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/1bd4cfd219a0.html",
-      "year": 2011,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 14495.0,
-      "price_currency": "CAD"
+      "name": "2003 Toyota Corolla 4-door Sedan CE 4A",
+      "vin": "2T1BR38E23C733242",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/eefb2793db61.html",
+      "year": 2003,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used"
     },
     {
-      "name": "2013 Audi A4 Allroad Quattro 2.0T Premium Tip Qtro",
-      "vin": "WA1UFCFL4DA228838",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/0548f4cd752d.html",
-      "year": 2013,
-      "make": "Audi",
-      "model": "A4",
-      "condition": "used",
-      "price": 14494.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Audi Q5 2.0T Technik quattro 7sp S Tronic",
-      "vin": "WA1CNAFY2J2041201",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/edfc2e25f834.html",
-      "year": 2018,
-      "make": "Audi",
-      "model": "Q5",
+      "name": "2016 Mercedes-Benz E-Class Sedan BlueTEC 4MATIC Sedan",
+      "vin": "WDDHF9HB3GB178209",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/485b5c09bde0.html",
+      "year": 2016,
+      "make": "Mercedes-Benz",
+      "model": "E-Class",
       "condition": "used",
       "price": 18494.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Subaru Outback 3.6R Limited w/ Eyesight at",
-      "vin": "4S4BSFNC7J3371502",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/935eb228aaf3.html",
-      "year": 2018,
-      "make": "Subaru",
-      "model": "Outback",
+      "name": "2016 Volvo XC60 T5 AWD SE Premier",
+      "vin": "YV4612RK1G2863246",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/a90ceae7422d.html",
+      "year": 2016,
+      "make": "Volvo",
+      "model": "XC60",
       "condition": "used",
-      "price": 23000.0,
+      "price": 19994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Mercedes-Benz GLE 4MATIC SUV",
+      "vin": "4JGDA6EBXHA952078",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/99ac1289236c.html",
+      "year": 2017,
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "condition": "used",
+      "price": 26994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Volvo XC60 T5 AWD Momentum",
+      "vin": "YV4102RK8J1043823",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/86928375560f.html",
+      "year": 2018,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 23494.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Audi Q3 2.0T Technik quattro 8sp Tiptronic",
+      "vin": "WA1FECF37K1070858",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/f294c469e116.html",
+      "year": 2019,
+      "make": "Audi",
+      "model": "Q3",
+      "condition": "used",
+      "price": 26494.0,
       "price_currency": "CAD"
     },
     {
@@ -57,18 +77,7 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 22994.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Volvo XC60 T6 AWD Inscription",
-      "vin": "LYVA22RL9LB455962",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/1cca30b3f5c2.html",
-      "year": 2020,
-      "make": "Volvo",
-      "model": "XC60",
-      "condition": "used",
-      "price": 32994.0,
+      "price": 21994.0,
       "price_currency": "CAD"
     },
     {
@@ -79,29 +88,7 @@
       "make": "Ford",
       "model": "F-150 4x4 - Supercab Lariat - 145 WB",
       "condition": "used",
-      "price": 46994.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Wrangler Sahara",
-      "vin": "1C4HJXEM9NW187733",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/d0c3a556654e.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 39494.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volvo XC60 Recharge Recharge R-Design",
-      "vin": "LYVBR0DM1NB949479",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/e2fc10626e43.html",
-      "year": 2022,
-      "make": "Volvo",
-      "model": "XC60",
-      "condition": "used",
-      "price": 34994.0,
+      "price": 46494.0,
       "price_currency": "CAD"
     },
     {
@@ -112,7 +99,29 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 39494.0,
+      "price": 38994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota 4Runner ",
+      "vin": "JTENU5JR2P6195431",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/40cf670bb975.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "4Runner",
+      "condition": "used",
+      "price": 55494.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volvo C40 Recharge TWIN Plus - Dark",
+      "vin": "YV4ED3GLXP2029772",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/502677dc9d2d.html",
+      "year": 2023,
+      "make": "Volvo",
+      "model": "C40 Recharge TWIN Plus - Dark",
+      "condition": "used",
+      "price": 36994.0,
       "price_currency": "CAD"
     },
     {
@@ -138,6 +147,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Audi SQ8 4.0 TFSI quattro",
+      "vin": "WA1AWBF11SD019645",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/0cc44ed0bf12.html",
+      "year": 2025,
+      "make": "Audi",
+      "model": "SQ8 4.0 TFSI quattro",
+      "condition": "used",
+      "price": 98994.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Mazda CX-70 PHEV GT AWD",
       "vin": "JM3KJDHA2S1118324",
       "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/059e43eb50f9.html",
@@ -149,14 +169,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volvo XC90 Plug-in Hybrid 2025.5 T8 AWD Plus Bright Theme 7-Seater",
-      "vin": "YV4H60PB6S1350106",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/7ee9e58cda10.html",
+      "name": "2025 Volvo XC40 B5 AWD Ultra Dark Theme",
+      "vin": "YV4L12UM6S2461419",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/used/21be64dbb474.html",
       "year": 2025,
       "make": "Volvo",
-      "model": "XC90 Plug-In Hybrid",
+      "model": "XC40",
       "condition": "used",
-      "price": 72994.0,
+      "price": 43494.0,
       "price_currency": "CAD"
     },
     {
