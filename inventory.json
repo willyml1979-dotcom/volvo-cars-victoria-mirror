@@ -1,7 +1,7 @@
 {
   "dealership": "Volvo Cars Victoria",
-  "generated_at": "2026-12-10T16:13:36",
-  "vehicle_count": 75,
+  "generated_at": "2026-12-10T17:28:37",
+  "vehicle_count": 76,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -192,24 +192,13 @@
     },
     {
       "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
-      "vin": "YV4L12UC5T2725819",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/9d755823c996.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "new",
-      "price": 50478.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
       "vin": "YV4L12UC6T2724971",
       "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/51f0aa40a7ae.html",
       "year": 2026,
       "make": "Volvo",
       "model": "XC40",
       "condition": "new",
-      "price": 59003.0,
+      "price": 59733.0,
       "price_currency": "CAD"
     },
     {
@@ -220,18 +209,7 @@
       "make": "Volvo",
       "model": "XC40",
       "condition": "new",
-      "price": 50728.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
-      "vin": "YV4L12UC5T2753958",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/b94dc23c8dbc.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "new",
-      "price": 53228.0,
+      "price": 53458.0,
       "price_currency": "CAD"
     },
     {
@@ -291,24 +269,13 @@
     },
     {
       "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
-      "vin": "YV4L12UC6T2806585",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/78e4e41ba58e.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "new",
-      "price": 52332.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
       "vin": "YV4L12UC5T2820039",
       "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/52eac244a3cd.html",
       "year": 2026,
       "make": "Volvo",
       "model": "XC40",
       "condition": "new",
-      "price": 53497.0,
+      "price": 54227.0,
       "price_currency": "CAD"
     },
     {
@@ -319,7 +286,7 @@
       "make": "Volvo",
       "model": "XC40",
       "condition": "new",
-      "price": 53982.0,
+      "price": 54712.0,
       "price_currency": "CAD"
     },
     {
@@ -330,18 +297,7 @@
       "make": "Volvo",
       "model": "XC40",
       "condition": "new",
-      "price": 54183.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
-      "vin": "YV4L12UC1T2726241",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/afdf0ee6e3e8.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "new",
-      "price": 54727.0,
+      "price": 53913.0,
       "price_currency": "CAD"
     },
     {
@@ -364,17 +320,6 @@
       "model": "XC40",
       "condition": "new",
       "price": 61947.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
-      "vin": "YV4L12UC4T2904238",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/a2f436cc759b.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "new",
-      "price": 58397.0,
       "price_currency": "CAD"
     },
     {
@@ -444,25 +389,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
-      "vin": "YV4H60RM9T1424005",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/99aa6be43666.html",
+      "name": "2026 Volvo XC40 B5 AWD Plus Dark Theme",
+      "vin": "YV4L12UC4T2904238",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/e9ba923f7ae8.html",
       "year": 2026,
       "make": "Volvo",
-      "model": "XC60 Plug-In Hybrid",
+      "model": "XC40",
       "condition": "new",
-      "price": 86028.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC60 Plug-in Hybrid T8 AWD Plus Dark Theme",
-      "vin": "YV4H60RC3T1499127",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/acb916c0b2fc.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC60 Plug-In Hybrid",
-      "condition": "new",
-      "price": 76623.0,
+      "price": 59127.0,
       "price_currency": "CAD"
     },
     {
@@ -484,7 +418,7 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "new",
-      "price": 68423.0,
+      "price": 68153.0,
       "price_currency": "CAD"
     },
     {
@@ -495,7 +429,7 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "new",
-      "price": 89323.0,
+      "price": 96053.0,
       "price_currency": "CAD"
     },
     {
@@ -555,17 +489,6 @@
     },
     {
       "name": "2027 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
-      "vin": "YV4HD0RM3V1550496",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/52d7530034f4.html",
-      "year": 2027,
-      "make": "Volvo",
-      "model": "XC60 Plug-In Hybrid",
-      "condition": "new",
-      "price": 96592.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
       "vin": "YV4HD0RM1V1530442",
       "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/482259b5f533.html",
       "year": 2027,
@@ -605,7 +528,7 @@
       "make": "Volvo",
       "model": "XC60 Plug-In Hybrid",
       "condition": "new",
-      "price": 90572.0,
+      "price": 91302.0,
       "price_currency": "CAD"
     },
     {
@@ -682,18 +605,51 @@
       "make": "Volvo",
       "model": "XC60 Plug-In Hybrid",
       "condition": "new",
-      "price": 91442.0,
+      "price": 92172.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
-      "vin": "YV4HD0RM8V1570131",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/18dffbe242a1.html",
+      "vin": "YV4HD0RM1V1580371",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/5c4107597c5a.html",
       "year": 2027,
       "make": "Volvo",
       "model": "XC60 Plug-In Hybrid",
       "condition": "new",
-      "price": 97472.0,
+      "price": 94842.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
+      "vin": "YV4HD0RM8V1577242",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/b1d5c20c0e3c.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "new",
+      "price": 91572.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
+      "vin": "YV4HD0RM5V1583788",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/d8d566131270.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "new",
+      "price": 90777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
+      "vin": "YV4HD0RM3V1580730",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/fa14980fe736.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "new",
+      "price": 89767.0,
       "price_currency": "CAD"
     },
     {
@@ -704,7 +660,7 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "new",
-      "price": 74142.0,
+      "price": 74872.0,
       "price_currency": "CAD"
     },
     {
@@ -715,7 +671,7 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "new",
-      "price": 73942.0,
+      "price": 74672.0,
       "price_currency": "CAD"
     },
     {
@@ -759,7 +715,7 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "new",
-      "price": 75242.0,
+      "price": 75972.0,
       "price_currency": "CAD"
     },
     {
@@ -770,7 +726,18 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "new",
-      "price": 71182.0,
+      "price": 71912.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC60 B5 AWD Ultra Dark Theme",
+      "vin": "YV4M22RM6V1589406",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/ab4d3ca9d89b.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "new",
+      "price": 75952.0,
       "price_currency": "CAD"
     },
     {
@@ -803,7 +770,7 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "new",
-      "price": 105745.0,
+      "price": 106621.0,
       "price_currency": "CAD"
     },
     {
@@ -814,18 +781,62 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "new",
-      "price": 101143.0,
+      "price": 102019.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Dark Theme 7-Seater",
-      "vin": "YV4HD0PMXV1578248",
-      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/d90a9f1c82a3.html",
+      "name": "2027 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Bright Theme 6-Seater",
+      "vin": "YV4HD0JF3V1579400",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/f28051841f9b.html",
       "year": 2027,
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "new",
-      "price": 106015.0,
+      "price": 107611.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Black Edition 7 Seater",
+      "vin": "YV4HD0PD0V1585872",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/d763eb179589.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "new",
+      "price": 104005.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Dark Theme 7-Seater",
+      "vin": "YV4HD0PMXV1586446",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/1cb0245c7eb3.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "new",
+      "price": 109873.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Dark Theme 7-Seater",
+      "vin": "YV4HD0PM1V1591244",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/896528df967a.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "new",
+      "price": 111925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Dark Theme 7-Seater",
+      "vin": "YV4HD0PM3V1580729",
+      "url": "https://willyml1979-dotcom.github.io/volvo-cars-victoria-mirror/new/76e21c48f2c9.html",
+      "year": 2027,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "new",
+      "price": 104851.0,
       "price_currency": "CAD"
     }
   ]
